@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+
+
+  <nav class="navbar">
+    <a href="#home" class="nav-link">Home</a>
+    <a href="#about" class="nav-link">About</a>
+    <a href="#work" class="nav-link">Work</a>
+    <a href="#resume" class="nav-link">Resume</a>
+    <a href="#contact" class="nav-link">Contact</a>
+  </nav>
+
+  <section id="home" class="section">
+    <h1>Welcome to My Portfolio</h1>
+    <iframe 
+      width="560" 
+      height="315" 
+      src="https://www.youtube.com/embed/Xdt4GVJvKaE?si=Nx2C82V0Rwe3tgRS" 
+      title="YouTube video player" 
+      frameborder="0" 
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" 
+      referrerpolicy="strict-origin-when-cross-origin" 
+      allowfullscreen>
+    </iframe>
+  </section>
+
+ 
+  <section id="about" class="section">
+    <h2>About</h2>
+    <p>
+      Tunisia is one of Africa's most beautiful countries. Enjoy this 4K scenic relaxation film featuring its landscapes — from the ancient Roman ruins to the endless Sahara Desert.
+    </p>
+  </section>
+
+
+  <section id="work" class="section">
+    <h2>My Work</h2>
+    <table class="work-table">
+      <thead>
+        <tr>
+          <th>Project</th>
+          <th>Description</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Portfolio</td>
+          <td>Personal website built with HTML, CSS, and Sass</td>
+        </tr>
+        <tr>
+          <td>Blog Platform</td>
+          <td>Simple blog layout using pure HTML/CSS</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+ 
+  <section id="resume" class="section">
+    <h2>Resume</h2>
+    <a href="https://www.youtube.com/" target="_blank" class="resume-link">View My Resume</a>
+  </section>
+
+  
+  <section id="contact" class="section">
+    <h2>Contact Me</h2>
+    <form class="contact-form" action="#" method="post">
+      <label for="name">Name:</label>
+      <input type="text" name="name" id="name" required />
+
+      <label for="email">Email:</label>
+      <input type="email" name="email" id="email" required />
+
+      <label for="message">Message:</label>
+      <textarea name="message" id="message" rows="4" required></textarea>
+
+      <button type="submit">Send</button>
+    </form>
+  </section>
+
+  
+  <footer class="footer">
+    <p>Created by Balti Med Amine</p>
+  </footer>
+
+</body>
+</html>
+
